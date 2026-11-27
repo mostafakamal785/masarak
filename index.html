@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<title>الرئيسية | مسارك</title>
+<link rel="stylesheet" href="style.css">
+<script src="data.js"></script>
+<script src="script.js"></script>
+</head>
+<body>
+<div id="wrap">
+<table id="top"><tr>
+<td class="r"></td>
+<td class="c"><span class="name">مسارك</span><br><span class="sub">دليل مبنى الكلية</span></td>
+<td class="l"></td>
+</tr></table>
+<table class="menu"><tr><td><a href="index.html" class="active">الرئيسية</a></td><td><a href="floor1.html">الدور الأرضي</a></td><td><a href="floor2.html">الدور الأول</a></td><td><a href="floor3.html">الدور الثاني</a></td><td><a href="contact.html">اتصل بنا</a></td></tr></table>
+<div id="content">
+<h1>أهلاً بكِ في مسارك</h1>
+<p>مسارك موقع يعرض مبنى الكلية. من خلاله تستطيعين الاطلاع على الأدوار الثلاثة، ومعرفة أرقام القاعات الدراسية والمعامل ومكاتب المدربات وأسمائهن، دون الحاجة إلى السؤال عنها في أول أيام الدراسة.</p>
+<div class="searchbox">
+<b>ابحثي عن قاعة أو مدربة:</b>
+<input type="text" id="q" placeholder="مثال: F070 أو مدربة 5" onkeyup="search()">
+<div id="results"></div>
+</div>
+<h2>هدف الموقع</h2>
+<p>مساعدة الطالبات الجدد والزائرات على الوصول إلى القاعة أو المكتب المطلوب بسهولة وبسرعة.</p>
+<h2>كيف أستخدم الموقع؟</h2>
+<table class="data"><tr><th>1</th><th>2</th><th>3</th></tr>
+<tr><td>اختاري الدور من القائمة أو ابحثي برقم القاعة أو اسم المدربة</td><td>انقري على القاعة في الخريطة لمعرفة رقمها ونوعها</td><td>انقري على المكتب لمعرفة رقمه وأسماء المدربات فيه</td></tr></table>
+<h2>الأدوار</h2>
+<table width="100%" cellspacing="10"><tr>
+<td class="card" width="33%"><a href="floor1.html">الدور الأرضي</a><br>رمز الغرف G</td>
+<td class="card" width="33%"><a href="floor2.html">الدور الأول</a><br>رمز الغرف F</td>
+<td class="card" width="33%"><a href="floor3.html">الدور الثاني</a><br>رمز الغرف S</td>
+</tr></table>
+<p class="note">حرف رقم الغرفة يدل على الدور: G للأرضي، وF للأول، وS للثاني.</p>
+</div>
+<div id="foot">مسارك - دليل مبنى الكلية<br>نسخة عرض: أسماء المدربات وهمية</div>
+</div>
+</body>
+</html>

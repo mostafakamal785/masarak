@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<title>الدور الأرضي | مسارك</title>
+<link rel="stylesheet" href="style.css">
+<script src="data.js"></script>
+<script src="script.js"></script>
+</head>
+<body>
+<div id="wrap">
+<table id="top"><tr>
+<td class="r"></td>
+<td class="c"><span class="name">مسارك</span><br><span class="sub">دليل مبنى الكلية</span></td>
+<td class="l"></td>
+</tr></table>
+<table class="menu"><tr><td><a href="index.html">الرئيسية</a></td><td><a href="floor1.html" class="active">الدور الأرضي</a></td><td><a href="floor2.html">الدور الأول</a></td><td><a href="floor3.html">الدور الثاني</a></td><td><a href="contact.html">اتصل بنا</a></td></tr></table>
+<div id="content">
+<h1>الدور الأرضي</h1>
+<div class="searchbox">
+<b>ابحثي عن قاعة أو مدربة:</b>
+<input type="text" id="q" placeholder="مثال: F070 أو مدربة 5" onkeyup="search()">
+<div id="results"></div>
+</div>
+<p>انقري على أي قاعة أو مكتب في الخريطة، أو على صفه في الجدول، لعرض بياناته.</p>
+<table width="100%" cellspacing="10"><tr>
+<td valign="top" width="423">
+<div id="mapbox" style="width:413px;height:825px">
+<img src="images/floor1.png" width="413" height="825" usemap="#plan" alt="خريطة الدور الأرضي">
+<div id="mark"></div>
+</div>
+<map name="plan"><area shape="rect" coords="8,50,103,163" alt="G049" title="G049" href="javascript:showItem(1,0)"><area shape="rect" coords="127,209,217,295" alt="G067" title="G067" href="javascript:showItem(1,1)"><area shape="rect" coords="127,295,217,394" alt="G067A" title="G067A" href="javascript:showItem(1,2)"><area shape="rect" coords="278,209,379,295" alt="G065" title="G065" href="javascript:showItem(1,3)"><area shape="rect" coords="278,295,379,394" alt="G065A" title="G065A" href="javascript:showItem(1,4)"><area shape="rect" coords="118,447,215,545" alt="G071" title="G071" href="javascript:showItem(1,5)"><area shape="rect" coords="118,544,215,640" alt="G071A" title="G071A" href="javascript:showItem(1,6)"><area shape="rect" coords="280,447,388,545" alt="G068" title="G068" href="javascript:showItem(1,7)"><area shape="rect" coords="280,544,388,640" alt="G068A" title="G068A" href="javascript:showItem(1,8)"><area shape="rect" coords="138,693,220,814" alt="G073" title="G073" href="javascript:showItem(1,9)"><area shape="rect" coords="270,693,364,814" alt="G076" title="G076" href="javascript:showItem(1,10)"></map>
+</td>
+<td valign="top"><div id="info">اختاري قاعة أو مكتباً من الخريطة.</div>
+<table class="legend"><tr><td bgcolor="#1b9aa0" width="22"></td><td>معمل حاسب أو قاعة</td></tr>
+<tr><td bgcolor="#3b7ea1"></td><td>قاعة نظرية أو ورشة</td></tr>
+<tr><td bgcolor="#a5d6b5"></td><td>مكتب مدربات</td></tr>
+<tr><td bgcolor="#9aa5a5"></td><td>مستودع أو خدمات</td></tr></table></td>
+</tr></table>
+<h2>مكاتب المدربات</h2><table class='data'><tr><th width='15%'>رقم المكتب</th><th>المدربات</th></tr><tr class="click" onclick="showItem(1,0)"><td>G049</td><td>أ. مدربة 1 - أ. مدربة 2 - أ. مدربة 3</td></tr></table>
+<script>showFromHash(1);</script>
+</div>
+<div id="foot">مسارك - دليل مبنى الكلية<br>نسخة عرض: أسماء المدربات وهمية</div>
+</div>
+</body>
+</html>

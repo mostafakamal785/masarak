@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<title>اتصل بنا | مسارك</title>
+<link rel="stylesheet" href="style.css">
+<script src="data.js"></script>
+<script src="script.js"></script>
+</head>
+<body>
+<div id="wrap">
+<table id="top"><tr>
+<td class="r"></td>
+<td class="c"><span class="name">مسارك</span><br><span class="sub">دليل مبنى الكلية</span></td>
+<td class="l"></td>
+</tr></table>
+<table class="menu"><tr><td><a href="index.html">الرئيسية</a></td><td><a href="floor1.html">الدور الأرضي</a></td><td><a href="floor2.html">الدور الأول</a></td><td><a href="floor3.html">الدور الثاني</a></td><td><a href="contact.html" class="active">اتصل بنا</a></td></tr></table>
+<div id="content">
+<h1>اتصل بنا</h1>
+<p>نسعد بتواصلك، ونرحّب باستفساراتك وملاحظاتك ومقترحاتك، يرجى تعبئة النموذج أدناه.</p>
+<form onsubmit="return checkForm()" action="#" method="post">
+<table width="100%" cellpadding="6">
+<tr><td width="20%">الاسم</td><td><input type="text" id="uname"></td></tr>
+<tr><td>البريد الإلكتروني</td><td><input type="text" id="email"></td></tr>
+<tr><td>نوع الرسالة</td><td><select id="kind"><option>استفسار</option><option>تصحيح معلومة</option><option>اقتراح</option></select></td></tr>
+<tr><td>الرسالة</td><td><textarea id="msg" rows="5"></textarea></td></tr>
+<tr><td></td><td><input type="submit" value="إرسال"> <input type="reset" value="مسح"></td></tr>
+</table></form>
+</div>
+<div id="foot">مسارك - دليل مبنى الكلية<br>نسخة عرض: أسماء المدربات وهمية</div>
+</div>
+</body>
+</html>

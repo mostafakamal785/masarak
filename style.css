@@ -1,0 +1,42 @@
+﻿
+body { background-color: #f4f8f8; font-family: Tahoma, Arial; color: #333333; margin: 0; direction: rtl; }
+#wrap { width: 900px; margin: 0 auto; background-color: white; border-left: 1px solid #d5e3e3; border-right: 1px solid #d5e3e3; }
+#top { width: 100%; background-color: #0e5559; color: white; border-bottom: 5px solid #a5d6b5; border-collapse: collapse; }
+#top td { padding: 8px 14px; vertical-align: middle; }
+#top td.r { text-align: right; width: 32%; }
+#top td.l { text-align: left; width: 22%; }
+#top td.c { text-align: center; }
+#top img { height: 70px; }
+#top .name { font-size: 38px; font-weight: bold; color: #ffffff; }
+#top .sub { font-size: 14px; color: #d9efe6; }
+table.menu { width: 100%; background-color: #1b9aa0; border-collapse: collapse; }
+table.menu td { text-align: center; padding: 0; border-left: 1px solid #168085; }
+table.menu a { display: block; padding: 12px 5px; color: white; text-decoration: none; font-weight: bold; }
+table.menu a:hover { background-color: #3b7ea1; }
+table.menu a.active { background-color: #4b4f54; }
+#content { padding: 20px; }
+h1 { color: #1b6f74; border-bottom: 3px solid #a5d6b5; padding-bottom: 6px; }
+h2 { color: #3b7ea1; }
+p { line-height: 1.9; }
+.card { border: 2px solid #a5d6b5; background-color: #f4fbf6; padding: 12px; text-align: center; }
+.card:hover { background-color: #a5d6b5; }
+.card a { color: #1b6f74; font-weight: bold; text-decoration: none; font-size: 18px; }
+table.data { width: 100%; border-collapse: collapse; margin-top: 10px; }
+table.data th { background-color: #1b9aa0; color: white; padding: 8px; border: 1px solid #168085; }
+table.data td { padding: 8px; border: 1px solid #c9dada; text-align: center; }
+table.data tr.click:hover { background-color: #e1f3ec; cursor: pointer; }
+#mapbox { position: relative; }
+.searchbox { background-color: #eef7f4; border: 2px solid #a5d6b5; padding: 10px; margin: 10px 0; }
+.searchbox input { width: 60%; margin-right: 8px; }
+#results { margin-top: 8px; line-height: 2; }
+#results a { color: #1b6f74; font-weight: bold; }
+#info ul { margin: 4px 0; line-height: 1.9; }
+#mapbox img { border: 0; }
+#mark { position: absolute; display: none; border: 4px solid #e8a317; background-color: rgba(232,163,23,0.3); }
+#info { border: 2px solid #3b7ea1; background-color: #eef5fa; padding: 12px; margin-top: 12px; min-height: 60px; }
+.note { background-color: #fff6df; border: 1px dashed #e8a317; padding: 6px; font-size: 13px; }
+input, select, textarea { font-family: Tahoma; padding: 6px; border: 1px solid #1b9aa0; width: 95%; }
+input[type=submit], input[type=reset] { width: auto; background-color: #1b9aa0; color: white; border: 0; padding: 8px 22px; cursor: pointer; }
+input[type=submit]:hover { background-color: #3b7ea1; }
+#foot { background-color: #4b4f54; color: #cfe3e3; text-align: center; padding: 12px; font-size: 13px; border-top: 5px solid #a5d6b5; }
+table.legend { margin-top: 14px; border-collapse: separate; border-spacing: 4px; font-size: 13px; }

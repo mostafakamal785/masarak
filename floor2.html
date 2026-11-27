@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<title>الدور الأول | مسارك</title>
+<link rel="stylesheet" href="style.css">
+<script src="data.js"></script>
+<script src="script.js"></script>
+</head>
+<body>
+<div id="wrap">
+<table id="top"><tr>
+<td class="r"></td>
+<td class="c"><span class="name">مسارك</span><br><span class="sub">دليل مبنى الكلية</span></td>
+<td class="l"></td>
+</tr></table>
+<table class="menu"><tr><td><a href="index.html">الرئيسية</a></td><td><a href="floor1.html">الدور الأرضي</a></td><td><a href="floor2.html" class="active">الدور الأول</a></td><td><a href="floor3.html">الدور الثاني</a></td><td><a href="contact.html">اتصل بنا</a></td></tr></table>
+<div id="content">
+<h1>الدور الأول</h1>
+<div class="searchbox">
+<b>ابحثي عن قاعة أو مدربة:</b>
+<input type="text" id="q" placeholder="مثال: F070 أو مدربة 5" onkeyup="search()">
+<div id="results"></div>
+</div>
+<p>انقري على أي قاعة أو مكتب في الخريطة، أو على صفه في الجدول، لعرض بياناته.</p>
+<table width="100%" cellspacing="10"><tr>
+<td valign="top" width="406">
+<div id="mapbox" style="width:396px;height:822px">
+<img src="images/floor2.png" width="396" height="822" usemap="#plan" alt="خريطة الدور الأول">
+<div id="mark"></div>
+</div>
+<map name="plan"><area shape="rect" coords="43,210,101,274" alt="F045" title="F045" href="javascript:showItem(2,0)"><area shape="rect" coords="19,89,62,157" alt="F047" title="F047" href="javascript:showItem(2,1)"><area shape="rect" coords="62,12,100,85" alt="F048" title="F048" href="javascript:showItem(2,2)"><area shape="rect" coords="101,12,155,85" alt="F049" title="F049" href="javascript:showItem(2,3)"><area shape="rect" coords="155,12,199,85" alt="F050" title="F050" href="javascript:showItem(2,4)"><area shape="rect" coords="198,89,244,157" alt="F051" title="F051" href="javascript:showItem(2,5)"><area shape="rect" coords="26,308,110,386" alt="F055" title="F055" href="javascript:showItem(2,6)"><area shape="rect" coords="26,386,110,459" alt="F055A" title="F055A" href="javascript:showItem(2,7)"><area shape="rect" coords="17,504,103,580" alt="F059" title="F059" href="javascript:showItem(2,8)"><area shape="rect" coords="17,580,103,657" alt="F059A" title="F059A" href="javascript:showItem(2,9)"><area shape="rect" coords="34,691,111,769" alt="F061" title="F061" href="javascript:showItem(2,10)"><area shape="rect" coords="50,276,100,310" alt="F062" title="F062" href="javascript:showItem(2,11)"><area shape="rect" coords="150,691,230,769" alt="F064" title="F064" href="javascript:showItem(2,12)"><area shape="rect" coords="150,504,242,580" alt="F067" title="F067" href="javascript:showItem(2,13)"><area shape="rect" coords="150,580,242,657" alt="F067A" title="F067A" href="javascript:showItem(2,14)"><area shape="rect" coords="150,308,238,386" alt="F070" title="F070" href="javascript:showItem(2,15)"><area shape="rect" coords="150,386,238,459" alt="F070A" title="F070A" href="javascript:showItem(2,16)"></map>
+</td>
+<td valign="top"><div id="info">اختاري قاعة أو مكتباً من الخريطة.</div>
+<table class="legend"><tr><td bgcolor="#1b9aa0" width="22"></td><td>معمل حاسب أو قاعة</td></tr>
+<tr><td bgcolor="#3b7ea1"></td><td>قاعة نظرية أو ورشة</td></tr>
+<tr><td bgcolor="#a5d6b5"></td><td>مكتب مدربات</td></tr>
+<tr><td bgcolor="#9aa5a5"></td><td>مستودع أو خدمات</td></tr></table></td>
+</tr></table>
+<h2>مكاتب المدربات</h2><table class='data'><tr><th width='15%'>رقم المكتب</th><th>المدربات</th></tr><tr class="click" onclick="showItem(2,0)"><td>F045</td><td>أ. مدربة 4 - أ. مدربة 5 - أ. مدربة 6 - أ. مدربة 7</td></tr><tr class="click" onclick="showItem(2,1)"><td>F047</td><td>أ. مدربة 8 - أ. مدربة 9</td></tr><tr class="click" onclick="showItem(2,2)"><td>F048</td><td>أ. مدربة 10 - أ. مدربة 11 - أ. مدربة 12</td></tr><tr class="click" onclick="showItem(2,3)"><td>F049</td><td>أ. مدربة 13 - أ. مدربة 14 - أ. مدربة 15 - أ. مدربة 16</td></tr><tr class="click" onclick="showItem(2,4)"><td>F050</td><td>أ. مدربة 17 - أ. مدربة 18 - أ. مدربة 19 - أ. مدربة 20 - أ. مدربة 21</td></tr><tr class="click" onclick="showItem(2,5)"><td>F051</td><td>أ. مدربة 22</td></tr></table>
+<script>showFromHash(2);</script>
+</div>
+<div id="foot">مسارك - دليل مبنى الكلية<br>نسخة عرض: أسماء المدربات وهمية</div>
+</div>
+</body>
+</html>
