@@ -31,7 +31,7 @@ function showFromHash(floor) {
   }
 }
 function search() {
-  var q = document.getElementById("q").value.toLowerCase().replace(" ", "");
+  var q = document.getElementById("q").value.toLowerCase().replace(/ /g, "");
   var box = document.getElementById("results");
   if (q.length < 2) {
     box.innerHTML = "";
@@ -42,7 +42,7 @@ function search() {
   for (var f = 1; f <= 3; f++) {
     for (var i = 0; i < floors[f].items.length; i++) {
       var item = floors[f].items[i];
-      var text = (item.code + " " + item.type + " " + item.names.join(" ")).toLowerCase();
+      var text = (item.code + " " + item.type + " " + item.names.join(" ")).toLowerCase().replace(/ /g, "");
       if (text.indexOf(q) != -1) {
         count++;
         html += "<a href='floor" + f + ".html#" + item.code + "'>" + item.code + " - " + floors[f].name + "</a>";
